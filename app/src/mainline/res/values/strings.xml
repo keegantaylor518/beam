@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Own authority so Beam can be installed next to Gadgetbridge / Gadgetbridge Light. -->
+    <string translatable="false" name="pebble_content_provider">io.github.keegantaylor518.beam.pebble_provider</string>
+    <string translatable="false" name="app_name">Beam</string>
+    <string translatable="false" name="title_activity_controlcenter">Beam</string>
+    <string translatable="false" name="about_activity_title">About Beam</string>
+    <string translatable="false" name="about_description">@string/about_description_generic</string>
+    <string translatable="false" name="gadgetbridge_running">Beam is running</string>
+</resources>

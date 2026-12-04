@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="nodomain.freeyourgadget.gadgetbridge.activities.ConfigureWorldClocks">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:divider="@null"
+        android:id="@+id/world_clock_list"
+        android:paddingBottom="8dp" />
+
+    <Button
+        android:id="@+id/add_action"
+        style="@style/Widget.App.LightPhone.TextAction"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/add_world_clock" />
+</LinearLayout>

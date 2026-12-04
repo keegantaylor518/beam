@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activities.DashboardFragment">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/dashboard_recyclerview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            tools:listitem="@layout/dashboard_widget_card" />
+
+        <View
+            android:id="@+id/dashboard_date_row_shade"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="?attr/bar_shade"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <!-- LightOS bottom bar: ‹ TODAY ›, tap the day for the calendar. -->
+    <androidx.compose.ui.platform.ComposeView
+        android:id="@+id/dashboard_light_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

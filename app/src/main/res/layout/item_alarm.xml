@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="0dp"
+    android:layout_marginVertical="0dp"
+    android:background="@android:color/transparent"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingVertical="14dp"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/alarm_item_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceHeadlineLarge" />
+
+            <ImageView
+                android:id="@+id/alarm_snooze"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="8dp"
+                android:contentDescription="@string/alarm_snooze"
+                android:src="@drawable/ic_activity_sleep"
+                android:visibility="gone"
+                app:tint="?android:attr/textColorSecondary" />
+
+            <ImageView
+                android:id="@+id/alarm_smart_wakeup"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_marginStart="8dp"
+                android:contentDescription="@string/alarm_smart_wakeup"
+                android:src="@drawable/ic_alarm_smart_wake"
+                android:visibility="gone"
+                app:tint="?android:attr/textColorSecondary" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <Button
+                android:id="@+id/alarm_item_delete"
+                style="@style/Widget.App.LightPhone.TextAction"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:minWidth="0dp"
+                android:text="@string/delete" />
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+             android:id="@+id/alarm_item_toggle"
+             android:layout_width="wrap_content"
+                 android:layout_height="wrap_content"
+                 app:useMaterialThemeColors="false"
+                 app:thumbTint="@color/light_switch_thumb"
+                 app:trackTint="@color/light_switch_track" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/dowSelector"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_monday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_mon_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_tuesday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_tue_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_wednesday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_wed_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_thursday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_thu_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_friday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_fri_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_saturday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_sat_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+
+            <androidx.appcompat.widget.AppCompatCheckedTextView
+                android:id="@+id/alarm_item_sunday"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/alarm_sun_short"
+                android:textAppearance="?attr/textAppearanceLabelMedium"
+                android:textColor="@color/alarm_dow" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

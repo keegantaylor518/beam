@@ -1,0 +1,23 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+         android:layout_height="0dp"
+         android:layout_weight="1"
+    tools:context="nodomain.freeyourgadget.gadgetbridge.activities.ConfigureAlarms">
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/alarm_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_alignParentTop="true"
+        android:clipToPadding="false"
+        android:paddingTop="6dp"
+        android:paddingBottom="8dp" />
+
+    <Button
+        android:id="@+id/add_action"
+        style="@style/Widget.App.LightPhone.TextAction"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/alarm_add" />
+</LinearLayout>

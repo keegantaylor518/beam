@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Light chart palette (light mode). Dark values live in values-night/colors.xml.
+         Monochrome by default; color only where a category can't be told apart by position. -->
+    <color name="light_chart_content" type="color">#000000</color>
+    <color name="light_chart_secondary" type="color">#666666</color>
+    <color name="light_chart_tertiary" type="color">#BBBBBB</color>
+    <color name="light_chart_fill" type="color">#33000000</color>
+    <color name="light_chart_faint" type="color">#1A000000</color>
+    <color name="light_chart_q1" type="color">#D0D0D0</color>
+    <color name="light_chart_q2" type="color">#A8A8A8</color>
+    <color name="light_chart_q3" type="color">#7A7A7A</color>
+    <color name="light_chart_q4" type="color">#404040</color>
+    <color name="light_chart_q5" type="color">#000000</color>
+    <!-- Light Phone 3 uses an achromatic UI; status and chart colors remain semantic. -->
+    <color name="primary_light" type="color">#000000</color>
+    <color name="primarydark_light" type="color">#000000</color>
+
+    <color name="primary_dark" type="color">#FFFFFF</color>
+    <color name="primarydark_dark" type="color">#FFFFFF</color>
+
+    <color name="accent" type="color">#000000</color>
+
+    <color name="primarytext_light" type="color">#000000</color>
+    <color name="primarytext_dark" type="color">#ffffff</color>
+
+    <color name="secondarytext" type="color">#ff808080</color>
+    <color name="tertiarytext_light" type="color">#ffd0d0d0</color>
+    <color name="tertiarytext_dark" type="color">#ff606060</color>
+    <color name="tertiarytext_black" type="color">#000000</color>
+
+    <color name="divider" type="color">#1f000000</color>
+
+    <color name="subtab_pill_dark" type="color">#303030</color>
+    <color name="subtab_pill_on_dark" type="color">#FFFFFF</color>
+    <color name="subtab_pill_light" type="color">#E8E8E8</color>
+
+    <color name="bar_shade_light" type="color">#1A000000</color>
+    <color name="bar_shade_dark" type="color">#59000000</color>
+    <color name="bar_shade_amoled_end" type="color">#00080808</color>
+
+    <color name="surface_contrasting_light" type="color">#F4F4F4</color>
+    <color name="toolbar_divider_contrasting_light" type="color">#E8E8E8</color>
+    <color name="stat_tile_bg_contrasting_dark" type="color">#1A1A1A</color>
+
+    <!-- Static Light theme screen background -->
+    <color name="window_background_light" type="color">#FFFFFF</color>
+    <color name="surface_container_lowest_light" type="color">#FFFFFF</color>
+    <color name="surface_container_low_light" type="color">#F5F5F5</color>
+    <color name="surface_container_light" type="color">#F0F0F0</color>
+    <color name="surface_container_high_light" type="color">#E8E8E8</color>
+    <color name="surface_container_highest_light" type="color">#E2E2E2</color>
+    <color name="on_surface_variant_light" type="color">#5A5A5A</color>
+    <color name="outline_light" type="color">#767676</color>
+    <color name="outline_variant_light" type="color">#D6D6D6</color>
+
+    <!-- Static Dark theme screen background (the "black background" option overrides it with black) -->
+    <color name="window_background_dark" type="color">#000000</color>
+    <color name="surface_container_lowest_dark" type="color">#000000</color>
+    <color name="surface_container_low_dark" type="color">#000000</color>
+    <color name="surface_container_dark" type="color">#000000</color>
+    <color name="surface_container_high_dark" type="color">#262626</color>
+    <color name="surface_container_highest_dark" type="color">#303030</color>
+    <color name="on_surface_variant_dark" type="color">#BDBDBD</color>
+    <color name="outline_dark" type="color">#8A8A8A</color>
+    <color name="outline_variant_dark" type="color">#303030</color>
+
+    <color name="chart_heartrate" type="color">@color/light_chart_content</color>
+    <color name="chart_heartrate_alternative" type="color">@color/light_chart_content</color>
+    <color name="chart_heartrate_fill" type="color">@color/light_chart_fill</color>
+    <color name="chart_heartrate_minimum" type="color">@color/light_chart_tertiary</color>
+    <color name="chart_heartrate_resting" type="color">@color/light_chart_secondary</color>
+    <color name="chart_heartrate_maximum" type="color">@color/light_chart_content</color>
+
+    <color name="chart_deep_sleep_light" type="color">#3E4C7A</color>
+    <color name="chart_deep_sleep_dark" type="color">#5B6BA3</color>
+
+    <color name="chart_light_sleep_light" type="color">#8A97BF</color>
+    <color name="chart_light_sleep_dark" type="color">#97A6D4</color>
+
+    <color name="chart_rem_sleep_light" type="color">#8A6A9E</color>
+    <color name="chart_rem_sleep_dark" type="color">#B08CC4</color>
+
+    <color name="chart_awake_sleep_light" type="color">#B98A5E</color>
+    <color name="chart_awake_sleep_dark" type="color">#D2A47A</color>
+
+    <color name="chart_activity_light" type="color">#000000</color>
+    <color name="chart_activity_dark" type="color">#FFFFFF</color>
+
+    <color name="chart_pai_weekly" type="color">@color/light_chart_content</color>
+    <color name="chart_pai_today" type="color">@color/light_chart_secondary</color>
+
+    <color name="chart_not_worn_light" type="color">#D8D8D8</color>
+    <color name="chart_not_worn_dark" type="color">#333333</color>
+
+    <color name="chart_stress_unknown" type="color">@color/light_chart_tertiary</color>
+    <color name="chart_stress_relaxed" type="color">#8A8A8A</color>
+    <color name="chart_stress_mild" type="color">#A89A86</color>
+    <color name="chart_stress_moderate" type="color">#C08A5C</color>
+    <color name="chart_stress_high" type="color">#A8473A</color>
+
+    <color name="hrv_status_balanced" type="color">@color/light_chart_q5</color>
+    <color name="hrv_status_unbalanced" type="color">@color/light_chart_q3</color>
+    <color name="hrv_status_low" type="color">@color/light_chart_q2</color>
+    <color name="hrv_status_poor" type="color">@color/light_chart_q1</color>
+    <color name="hrv_status_char_line_color" type="color">@color/light_chart_content</color>
+    <color name="hrv_status_range_color" type="color">@color/light_chart_faint</color>
+    <color name="hrv_status_last_night_color" type="color">@color/light_chart_content</color>
+    <color name="hrv_status_baseline_color" type="color">@color/light_chart_secondary</color>
+    <color name="hrv_status_baseline_fill_color" type="color">@color/light_chart_faint</color>
+    <color name="training_load_dark" type="color">#FFFFFF</color>
+    <color name="training_load" type="color">#000000</color>
+    <color name="training_chronic_load" type="color">@color/light_chart_secondary</color>
+    <color name="training_load_optimal" type="color">@color/light_chart_tertiary</color>
+    <color name="training_load_optimal_fill_color" type="color">@color/light_chart_faint</color>
+    <color name="training_load_low" type="color">@color/light_chart_tertiary</color>
+    <color name="training_load_high" type="color">#A8473A</color>
+    <color name="device_status_connected" type="color">#4ADE80</color>
+    <color name="device_status_connecting" type="color">#FACC15</color>
+    <color name="device_status_busy" type="color">#F87171</color>
+    <color name="vo2max_running_char_line_color" type="color">@color/light_chart_content</color>
+    <color name="vo2max_cycling_char_line_color" type="color">@color/light_chart_secondary</color>
+    <color name="vo2max_value_poor_color" type="color">@color/light_chart_q1</color>
+    <color name="vo2max_value_fair_color" type="color">@color/light_chart_q2</color>
+    <color name="vo2max_value_good_color" type="color">@color/light_chart_q3</color>
+    <color name="vo2max_value_excellent_color" type="color">@color/light_chart_q4</color>
+    <color name="vo2max_value_superior_color" type="color">@color/light_chart_q5</color>
+    <color name="body_energy_level_color" type="color">@color/light_chart_content</color>
+    <color name="body_energy_lost_color" type="color">@color/light_chart_tertiary</color>
+    <color name="chart_solar_charging_color" type="color">@color/light_chart_secondary</color>
+    <color name="steps_color" type="color">@color/light_chart_content</color>
+    <color name="calories_color" type="color">@color/light_chart_content</color>
+    <color name="calories_resting_color" type="color">@color/light_chart_secondary</color>
+    <color name="hydration_color" type="color">@color/light_chart_content</color>
+    <color name="respiratory_rate_color" type="color">@color/light_chart_content</color>
+    <color name="chart_temperature" type="color">@color/light_chart_content</color>
+    <color name="chart_temperature_average" type="color">@color/light_chart_secondary</color>
+    <color name="spo2_color" type="color">@color/light_chart_content</color>
+    <color name="spo2_avg_color_light" type="color">#666666</color>
+    <color name="spo2_avg_color_dark" type="color">#BBBBBB</color>
+    <color name="blood_pressure_systolic_color" type="color">@color/light_chart_content</color>
+    <color name="blood_pressure_diastolic_color" type="color">@color/light_chart_secondary</color>
+
+    <color name="row_separator_light" type="color">#ffe2e2e5</color>
+    <color name="row_separator_dark" type="color">#2C2C2C</color>
+
+    <!-- Black (AMOLED) option: tiles and their border -->
+    <color name="stat_tile_bg_amoled" type="color">#080808</color>
+    <color name="stat_tile_border_amoled" type="color">#333333</color>
+    <color name="table_header_rule_light" type="color">#D8D4D0</color>
+    <color name="table_header_rule_dark" type="color">#3A3A3A</color>
+    <color name="gauge_line_color" type="color">#19808080</color>
+
+    <color name="hr_zone_warm_up_color" type="color">#8A8A8A</color>
+    <color name="hr_zone_easy_color" type="color">#A89A86</color>
+    <color name="hr_zone_aerobic_color" type="color">#C08A5C</color>
+    <color name="hr_zone_threshold_color" type="color">#B86A42</color>
+    <color name="hr_zone_maximum_color" type="color">#A8473A</color>
+
+    <color name="training_readiness_poor" type="color">@color/light_chart_q1</color>
+    <color name="training_readiness_low" type="color">@color/light_chart_q2</color>
+    <color name="training_readiness_moderate" type="color">@color/light_chart_q3</color>
+    <color name="training_readiness_high" type="color">@color/light_chart_q4</color>
+    <color name="training_readiness_prime" type="color">@color/light_chart_q5</color>
+
+    <color name="chart_cadence_circle" type="color">@color/light_chart_content</color>
+    <color name="chart_line_speed" type="color">@color/light_chart_content</color>
+    <color name="chart_line_elevation" type="color">@color/light_chart_content</color>
+    <color name="chart_line_heart_rate" type="color">@color/light_chart_content</color>
+    <color name="chart_line_power" type="color">@color/light_chart_content</color>
+    <color name="chart_line_swolf" type="color">@color/light_chart_content</color>
+    <color name="chart_line_stroke_rate" type="color">@color/light_chart_content</color>
+    <color name="chart_highline_dolor" type="color">@color/light_chart_secondary</color>
+    <color name="chart_line_depth" type="color">@color/light_chart_content</color>
+    <color name="chart_line_distance" type="color">@color/light_chart_content</color>
+    <color name="chart_line_stride" type="color">@color/light_chart_content</color>
+    <color name="chart_line_body_energy" type="color">@color/light_chart_content</color>
+    <color name="chart_line_stamina" type="color">@color/light_chart_content</color>
+    <color name="chart_line_step_length" type="color">@color/light_chart_content</color>
+    <color name="chart_interval_active" type="color">@color/light_chart_content</color>
+    <color name="chart_interval_rest" type="color">@color/light_chart_secondary</color>
+    <color name="chart_interval_unknown" type="color">@color/light_chart_tertiary</color>
+    <color name="chart_cns_toxicity" type="color">#A8473A</color>
+    <color name="chart_n2_load" type="color">#B86A42</color>
+
+    <color name="chart_battery_level" type="color">@color/light_chart_content</color>
+    <color name="chart_battery_voltage" type="color">@color/light_chart_secondary</color>
+    <color name="chart_battery_current" type="color">@color/light_chart_secondary</color>
+    <color name="chart_battery_power" type="color">@color/light_chart_secondary</color>
+    <color name="chart_battery_temperature" type="color">@color/light_chart_secondary</color>
+    <color name="chart_sport_statistics_second" type="color">@color/light_chart_secondary</color>
+
+    <!-- Fixed dark blue for the sport statistics bar chart, independent of theme/accent. -->
+
+    <attr name="row_separator" format="color" />
+    <attr name="stat_tile_bg" format="color" />
+    <attr name="stat_tile_border" format="color" />
+    <attr name="activity_icon_bg" format="color" />
+    <attr name="table_header_rule" format="color" />
+
+    <color name="map_track_default" type="color">#fc5203</color>
+
+    <color name="workout_step_color_warmup" type="color">#FFB74D</color>
+    <color name="workout_step_color_active" type="color">#EF5350</color>
+    <color name="workout_step_color_main" type="color">#E53935</color>
+    <color name="workout_step_color_recover" type="color">#9575CD</color>
+    <color name="workout_step_color_rest" type="color">#67A463</color>
+    <color name="workout_step_color_cooldown" type="color">#64B5F6</color>
+    <color name="workout_step_color_other" type="color">#7B7F87</color>
+    <color name="workout_step_color_group" type="color">#B0BEC5</color>
+
+    <color name="transparent">#00000000</color>
+
+    <drawable name="selected">@color/accent</drawable>
+
+</resources>
