@@ -450,7 +450,8 @@ class BeamWorkoutActivity : BeamLoadActivity<BeamWorkoutActivity.Data>() {
             val zoneNames = (1..5).map { getString(R.string.beam_zone, it) }
             val charts = workoutCharts.mapNotNull { c ->
                 // Zero readings are dropouts (cadence while stopped, a lost HR fix), not values.
-                val pts = c.series.points.filter { it.y.isFinite() && it.y != 0.0 }.map { it.x.toLong() to it.y.toFloat() }
+                // Except power: 0 W is a real reading whenever you coast.
+                val pts = c.series.points.filter { it.y.isFinite() && (it.y != 0.0 || c.id == "power") }.map { it.x.toLong() to it.y.toFloat() }
                 if (pts.size < 2) return@mapNotNull null
                 // A line that only ever climbs (distance so far) says nothing the total doesn't.
                 if (pts.zipWithNext().all { (a, b) -> b.second >= a.second }) return@mapNotNull null
