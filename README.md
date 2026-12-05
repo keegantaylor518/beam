@@ -41,6 +41,10 @@ Gadgetbridge can't reach.
    release so LightOS treats Beam as a trusted build.
 4. Open Beam. The first run asks for Bluetooth and goes straight to pairing.
 
+On LightOS, Bluetooth pairing belongs to the operating system: Beam can't pair a device by itself.
+Pair it in LightOS Bluetooth settings first, then come back to Beam and pick it from the list
+(Menu → Device → Pair a device). On a regular Android phone, Beam can scan and pair on its own.
+
 Beam has its own app ID (`io.github.keegantaylor518.beam`), so it installs next to Gadgetbridge or
 Gadgetbridge Light. Releases are signed with one key; its SHA-256 is
 `f383bdc854d37e21b9273ee675c3526b5834a2d705a94362a585e91abf89272b`.
@@ -77,9 +81,32 @@ Where Beam's code lives:
 | `widgets/impl/` | The board's lines (each stat's number and which page it opens) |
 | `activities/LightSettingsActivity.kt`, `activities/BeamMenuActivity.kt` | Settings and Menu |
 
-Everything else is Gadgetbridge: device drivers, sync, the database.
+Everything else is Gadgetbridge: device drivers, sync, the database. Gadgetbridge's
+[developer documentation](https://gadgetbridge.org/internals/development/project-overview/) covers
+that side.
+
+Release builds are signed with a keystore that is never committed to this repository.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+
+## Problems and feedback
+
+Open an issue on [this repository](https://github.com/keegantaylor518/beam/issues). Say which
+device you use and what you expected to see. For crashes or sync trouble, a log helps: with the
+phone on USB and adb set up, run
+
+```text
+adb logcat --pid=$(adb shell pidof io.github.keegantaylor518.beam) > beam.log
+```
+
+reproduce the problem, then attach `beam.log`. If the phone crashes during device discovery,
+turn off any "privacy guard" style feature while pairing.
+
+Problems in a device driver itself (a watch that won't sync at all, or wrong numbers from the
+device) usually belong upstream in
+[Gadgetbridge's issue tracker](https://codeberg.org/Freeyourgadget/Gadgetbridge/issues), where
+support for new devices is also added. Beam picks those changes up when it updates its
+Gadgetbridge base.
 
 ## History
 
